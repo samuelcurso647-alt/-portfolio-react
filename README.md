@@ -1,2 +1,26 @@
-# -portfolio-react
-“Portfólio profissional em React — páginas, componentes reutilizáveis, deploy”
+src/
+
+assets/
+
+components/
+
+pages/
+
+styles/
+
+public/
+
+docs/
+{
+
+"scripts": {
+
+"dev": "vite",
+
+"build": "vite build",
+
+"preview": "vite preview"
+
+}
+
+}
